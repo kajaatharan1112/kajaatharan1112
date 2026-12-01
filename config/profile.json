@@ -1,0 +1,46 @@
+{
+  "username": "kajaatharan1112",
+  "name": "Kajaatharan Mahendran",
+  "eyebrow": "SOFTWARE ENGINEERING",
+  "headline": "Software Architecture & Application Security",
+  "tagline": "Building scalable, secure and maintainable systems.",
+  "role": "Associate Software Engineer @ Unicom TIC",
+
+  "stats": {
+    "exclude_repos": ["kajaatharan1112"],
+    "exclude_forks": true,
+    "exclude_languages": ["Objective-C", "Swift", "Kotlin", "C++", "CMake", "C", "Makefile", "Dockerfile"],
+    "top_languages": 6
+  },
+
+  "activity": {
+    "exclude_repos": ["kajaatharan1112"],
+    "max_entries": 5
+  },
+
+  "tech_stack": [
+    { "group": "Frontend", "items": [["Angular", "angular-original"], ["React", "react-original"], ["TypeScript", "typescript-original"], ["Tailwind CSS", "tailwindcss-original"], ["Vite", "vitejs-original"]] },
+    { "group": "Backend", "items": [["C#", "csharp-original"], [".NET", "dotnetcore-original"], ["Python", "python-original"], ["Flask", "flask"], ["FastAPI", "fastapi-original"]] },
+    { "group": "Databases", "items": [["PostgreSQL", "postgresql-original"], ["SQL Server", "microsoftsqlserver-original"], ["SQLite", "sqlite-original"], ["Supabase", "supabase-original"]] },
+    { "group": "Cloud & DevOps", "items": [["Docker", "docker-original"], ["GitHub Actions", "githubactions-original"], ["Azure", "azure-original"], ["AWS", "amazonwebservices-original-wordmark"], ["Git", "git-original"]] },
+    { "group": "Mobile", "items": [["Flutter", "flutter-original"], ["Dart", "dart-original"]] },
+    { "group": "OS & Security", "items": [["Linux", "linux"], ["Kali Linux", "kalilinux"], ["PowerShell", "powershell-original"]] }
+  ],
+
+  "architecture_chips": {
+    "used": ["REST APIs", "Clean Architecture", "Multi-tenancy"],
+    "exploring": ["Modular Monolith", "CQRS", "Apache Kafka", "API Gateway"]
+  },
+
+  "projects": [
+    { "repo": "vinayack---The-cybersecurity-automation-", "title": "vinayack", "icon": "shield-check", "tags": ["Python", "Docker", "Security notes"] },
+    { "repo": "ai-pet-camera-system", "title": "ai-pet-camera-system", "icon": "network", "tags": ["Python", "FastAPI", "Networking"] },
+    { "repo": "pdf-Scanner-flatter-", "title": "pdf-Scanner", "icon": "box", "tags": ["Dart", "Flutter"] },
+    { "repo": "Blazer_frame_work_car_rental_unicom.tic", "title": "Blazor Car Rental", "icon": "folder-git-2", "language": "C#", "tags": ["Blazor", "HTML"] }
+  ],
+
+  "language_colors": {
+    "Python": "#3572A5", "C#": "#178600", "TypeScript": "#3178C6", "JavaScript": "#F1E05A",
+    "Dart": "#00B4AB", "HTML": "#E34C26", "CSS": "#663399", "Shell": "#89E051", "PowerShell": "#012456"
+  }
+}
