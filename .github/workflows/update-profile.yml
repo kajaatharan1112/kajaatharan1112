@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: "30 0 * * *" # daily, 06:00 Sri Lanka time
   workflow_dispatch:
+  # Rebuild when the hand-maintained inputs change. Commits pushed by this
+  # workflow use GITHUB_TOKEN and never trigger another run.
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
 
 # Only one run at a time; a newer run cancels an older one.
 concurrency:
@@ -42,5 +50,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update profile stats and activity"
+          git commit -m "chore(bot): refresh profile data from GitHub API"
           git push

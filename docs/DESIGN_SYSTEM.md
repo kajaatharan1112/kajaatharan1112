@@ -33,15 +33,36 @@ SVGs shown through `<img>` cannot load web fonts, so Inter / JetBrains Mono rend
 - No emojis. Section icons are Lucide (stroke 2); technology logos are Devicon or Simple Icons.
 - Text that should be searchable stays in Markdown; every SVG has descriptive `alt` text and an SVG `<title>`.
 
-## Card sizes
+## Banner
+
+`assets/banners/profile-banner.webp` (2172 × 724, 3:1, ~159 KB) is shown at 100 % width. It is a dark image and is used for both themes. Its text is already part of the image, so nothing is overlaid; the `alt` text repeats it for screen readers and search.
+
+## Layout and card sizes
+
+The README column on a desktop profile page is 831 px wide. Cards use fixed pixel widths so they sit side by side on desktop and stack one per row on phones (GitHub caps images at 100 % width).
 
 | Card | Size |
 |---|---|
-| Header banner | 880 × 232 |
-| Tech stack | 880 × variable (46 px rows) |
-| Stats tiles | 880 × 112 |
-| Languages | 880 × variable |
-| Project card | 430 × 150 (two per row at 49 %) |
+| Contact button | auto × 46 |
+| Focus, tech group, project, status, building, learning | 410 × variable (two per row) |
+| Principle | 272 × 128 (three per row) |
+| Stats tiles, languages | 880 × variable, shown at 100 % |
+
+Two tech-stack cards that share a row also share a height.
+
+## Type scale inside SVGs
+
+| Use | Size / weight |
+|---|---|
+| Card title | 16–18 px, 700 |
+| Body / description | 14–15 px, 400 |
+| Metadata | 12.5–13.5 px |
+| Eyebrow labels | 10.5–11 px JetBrains Mono, uppercase, letter-spacing 1.6 |
+| Big numbers | 28 px, 700 |
+
+## Status colours
+
+Blue marks the current phase or focus. Green is not used for status, so nothing suggests a live "online" state.
 
 ## Licences
 

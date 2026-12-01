@@ -1,10 +1,70 @@
 {
   "username": "kajaatharan1112",
-  "name": "Kajaatharan Mahendran",
-  "eyebrow": "SOFTWARE ENGINEERING",
-  "headline": "Software Architecture & Application Security",
-  "tagline": "Building scalable, secure and maintainable systems.",
-  "role": "Associate Software Engineer @ Unicom TIC",
+
+  "contact": [
+    { "key": "linkedin", "label": "LinkedIn", "icon": "lucide:linkedin", "url": "https://www.linkedin.com/in/kajaatharan-mahendran" },
+    { "key": "email", "label": "Email", "icon": "lucide:mail", "url": "https://mail.google.com/mail/?view=cm&fs=1&to=kajaatharan1112@gmail.com" },
+    { "key": "github", "label": "GitHub", "icon": "lucide:github", "url": "https://github.com/kajaatharan1112" },
+    { "key": "x", "label": "X", "icon": "tech:x", "url": "https://x.com/Kajaatharan1112" }
+  ],
+
+  "status": {
+    "focus": "Software Architecture",
+    "focus_detail": "and application security",
+    "building": "Enterprise Architecture v1",
+    "phase": "Designing"
+  },
+
+  "focus": [
+    { "key": "architecture", "icon": "network", "title": "Software Architecture", "text": "Modular architecture, system design, maintainability and scalability." },
+    { "key": "security", "icon": "shield-check", "title": "Application Security", "text": "Secure development, authorization, access control and input validation." },
+    { "key": "clean", "icon": "layers", "title": "Clean Architecture", "text": "Layered design, separation of concerns and dependency direction." },
+    { "key": "saas", "icon": "database", "title": "Multi-tenant SaaS", "text": "Tenant isolation, enterprise applications and database design." }
+  ],
+
+  "tech_stack": [
+    { "key": "frontend", "group": "Frontend Engineering", "items": [["Angular", "angular-original"], ["React", "react-original"], ["TypeScript", "typescript-original"], ["Tailwind CSS", "tailwindcss-original"], ["Vite", "vitejs-original"]] },
+    { "key": "backend", "group": "Backend Engineering", "items": [["C#", "csharp-original"], [".NET", "dotnetcore-original"], ["Python", "python-original"], ["Flask", "flask"], ["FastAPI", "fastapi-original"]] },
+    { "key": "databases", "group": "Databases", "items": [["PostgreSQL", "postgresql-original"], ["SQL Server", "microsoftsqlserver-original"], ["SQLite", "sqlite-original"], ["Supabase", "supabase-original"]] },
+    { "key": "devops", "group": "Cloud and DevOps", "items": [["Docker", "docker-original"], ["GitHub Actions", "githubactions-original"], ["Azure", "azure-original"], ["AWS", "amazonwebservices-original-wordmark"], ["Git", "git-original"]] },
+    { "key": "mobile", "group": "Mobile Development", "items": [["Flutter", "flutter-original"], ["Dart", "dart-original"]] },
+    { "key": "os", "group": "Operating Systems and Security", "items": [["Linux", "linux"], ["Kali Linux", "kalilinux"], ["PowerShell", "powershell-original"]] },
+    { "key": "architecture", "group": "Architecture and Messaging", "items": [["REST APIs", "lucide:route"], ["Clean Architecture", "lucide:layers"], ["Multi-tenancy", "lucide:database"]] },
+    { "key": "exploring", "group": "Currently Exploring", "exploring": true, "items": [["Modular Monolith", "lucide:boxes"], ["CQRS", "lucide:git-merge"], ["Apache Kafka", "apachekafka-original"], ["API Gateway", "lucide:shield-check"]] }
+  ],
+
+  "projects": [
+    { "repo": "vinayack---The-cybersecurity-automation-", "title": "vinayack", "icon": "shield-check", "tags": ["Docker", "Security notes"] },
+    { "repo": "ai-pet-camera-system", "title": "ai-pet-camera-system", "icon": "network", "tags": ["FastAPI", "Networking"] },
+    { "repo": "pdf-Scanner-flatter-", "title": "pdf-Scanner", "icon": "box", "tags": ["Flutter", "Mobile"] },
+    { "repo": "Blazer_frame_work_car_rental_unicom.tic", "title": "Blazor Car Rental", "icon": "folder-git-2", "language": "C#", "tags": ["Blazor", "HTML"] }
+  ],
+  "recently_active": { "max": 2, "days": 60 },
+
+  "building": {
+    "title": "Enterprise Architecture v1",
+    "note": "Personal project · no public repository yet",
+    "phases": ["Planning", "Designing", "In development", "Released"],
+    "phase": "Designing",
+    "repo": null,
+    "tags": ["Modular monolith", "Clean Architecture", "CQRS", "Kafka", "API Gateway", "Multi-tenant", "PostgreSQL", "SQL Server", "Angular", "React", "Flutter"]
+  },
+
+  "learning": [
+    { "icon": "shield-check", "title": "Advanced application security", "detail": "Threat modeling, secure coding" },
+    { "icon": "git-merge", "title": "Event-driven architecture", "detail": "Messaging, CQRS, Kafka" },
+    { "icon": "network", "title": "System design", "detail": "Scalability and module boundaries" },
+    { "icon": "terminal", "title": "Linux and networking", "detail": "Kali Linux security lab" }
+  ],
+
+  "principles": [
+    { "key": "security", "icon": "shield-check", "title": "Security by design", "text": "Deny by default; validate at every boundary." },
+    { "key": "boundaries", "icon": "boxes", "title": "Clear module boundaries", "text": "Modules own their data and talk through contracts." },
+    { "key": "tenancy", "icon": "lock", "title": "Tenant isolation", "text": "One tenant can never read another tenant's data." },
+    { "key": "maintainability", "icon": "wrench", "title": "Maintainability first", "text": "Readable code over clever code." },
+    { "key": "performance", "icon": "gauge", "title": "Performance awareness", "text": "Measure first, then fix the real bottleneck." },
+    { "key": "automation", "icon": "refresh-cw", "title": "Automation", "text": "Reproducible builds and checks in CI." }
+  ],
 
   "stats": {
     "exclude_repos": ["kajaatharan1112"],
@@ -14,33 +74,21 @@
   },
 
   "activity": {
+    "owners": ["kajaatharan1112"],
     "exclude_repos": ["kajaatharan1112"],
     "max_entries": 5
   },
 
-  "tech_stack": [
-    { "group": "Frontend", "items": [["Angular", "angular-original"], ["React", "react-original"], ["TypeScript", "typescript-original"], ["Tailwind CSS", "tailwindcss-original"], ["Vite", "vitejs-original"]] },
-    { "group": "Backend", "items": [["C#", "csharp-original"], [".NET", "dotnetcore-original"], ["Python", "python-original"], ["Flask", "flask"], ["FastAPI", "fastapi-original"]] },
-    { "group": "Databases", "items": [["PostgreSQL", "postgresql-original"], ["SQL Server", "microsoftsqlserver-original"], ["SQLite", "sqlite-original"], ["Supabase", "supabase-original"]] },
-    { "group": "Cloud & DevOps", "items": [["Docker", "docker-original"], ["GitHub Actions", "githubactions-original"], ["Azure", "azure-original"], ["AWS", "amazonwebservices-original-wordmark"], ["Git", "git-original"]] },
-    { "group": "Mobile", "items": [["Flutter", "flutter-original"], ["Dart", "dart-original"]] },
-    { "group": "OS & Security", "items": [["Linux", "linux"], ["Kali Linux", "kalilinux"], ["PowerShell", "powershell-original"]] }
-  ],
+  "releases": { "max_entries": 3 },
 
-  "architecture_chips": {
-    "used": ["REST APIs", "Clean Architecture", "Multi-tenancy"],
-    "exploring": ["Modular Monolith", "CQRS", "Apache Kafka", "API Gateway"]
+  "articles": {
+    "rss_url": null,
+    "items": [],
+    "max_entries": 3
   },
-
-  "projects": [
-    { "repo": "vinayack---The-cybersecurity-automation-", "title": "vinayack", "icon": "shield-check", "tags": ["Python", "Docker", "Security notes"] },
-    { "repo": "ai-pet-camera-system", "title": "ai-pet-camera-system", "icon": "network", "tags": ["Python", "FastAPI", "Networking"] },
-    { "repo": "pdf-Scanner-flatter-", "title": "pdf-Scanner", "icon": "box", "tags": ["Dart", "Flutter"] },
-    { "repo": "Blazer_frame_work_car_rental_unicom.tic", "title": "Blazor Car Rental", "icon": "folder-git-2", "language": "C#", "tags": ["Blazor", "HTML"] }
-  ],
 
   "language_colors": {
     "Python": "#3572A5", "C#": "#178600", "TypeScript": "#3178C6", "JavaScript": "#F1E05A",
-    "Dart": "#00B4AB", "HTML": "#E34C26", "CSS": "#663399", "Shell": "#89E051", "PowerShell": "#012456"
+    "Dart": "#00B4AB", "HTML": "#E34C26", "CSS": "#663399", "Shell": "#89E051", "PowerShell": "#5391FE"
   }
 }
