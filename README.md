@@ -13,7 +13,7 @@
 </p>
 
 <!-- PROFILE:STAMP:START -->
-<sub>Status comes from <code>config/profile.json</code> and public GitHub data. Profile data last changed 1 Dec 2026 (UTC); this is not a live online indicator.</sub>
+<sub>Status comes from <code>config/profile.json</code> and public GitHub data. Profile data last changed 4 Dec 2026 (UTC); this is not a live online indicator.</sub>
 <!-- PROFILE:STAMP:END -->
 
 <h2><img src="assets/icons/lucide/user-round.svg" width="22" height="22" alt="" />&nbsp;About me</h2>
